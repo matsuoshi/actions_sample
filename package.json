@@ -1,0 +1,9 @@
+{
+  "scripts": {
+    "lint": "prettier --check **/*.{html,js,css}",
+    "fix": "prettier --write **/*.{html,js,css}"
+  },
+  "devDependencies": {
+    "prettier": "^3.7.3"
+  }
+}
